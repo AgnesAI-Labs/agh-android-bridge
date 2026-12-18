@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "@agh-android/agh-android-bridge",
+  "version": "0.3.0",
+  "canonicalId": "npm:@dsh-android/dsh-android-bridge@0.3.0",
+  "originRepo": "kelai141/dsh-mobile-apk",
+  "sourceDigest": "sha256:61c9371444d693af8994e52bc008ad2825c8fea6ed05b0824ed467623a47b505",
+  "candidateDigest": "sha256:82af6493d5736676d3eaac2df923b8f316ee6d2223f470f7fa9b79628e5df909",
+  "updatedAt": "2026-12-18T11:42:11.226Z"
+}

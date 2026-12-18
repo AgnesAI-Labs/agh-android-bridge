@@ -1,0 +1,60 @@
+{
+  "name": "@agh-android/agh-android-bridge",
+  "version": "0.3.0",
+  "description": "Shared native browser transport for the AGH Android mobile host: framed IPC to the application-private native socket plus native capability reporting.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "agnes": {
+    "provides": [
+      "tool",
+      "skills"
+    ],
+    "plugins": [
+      {
+        "id": "ext:@agh-android/agh-android-bridge/main",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills",
+          "self"
+        ],
+        "capabilities": {
+          "tools": {
+            "names": [
+              "android_bridge_status",
+              "android_browser_control"
+            ],
+            "prefix": "android_"
+          }
+        }
+      }
+    ],
+    "metadata": {
+      "displayName": "Android native bridge",
+      "summary": "Drives the Android host native browser over the application-private socket and reports native capability tiers.",
+      "description": "Drives the Android host native browser over the application-private socket and reports native capability tiers.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "Android 原生桥",
+          "summary": "通过应用私有 socket 驱动 Android 宿主原生浏览器，并读取原生能力等级。",
+          "description": "通过应用私有 socket 驱动 Android 宿主原生浏览器，并读取原生能力等级。"
+        }
+      }
+    }
+  }
+}
